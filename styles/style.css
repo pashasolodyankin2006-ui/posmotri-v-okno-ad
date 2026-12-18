@@ -81,6 +81,7 @@ ol {
 }
 
 .result__video {
+  display: block;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
@@ -150,6 +151,10 @@ ol {
 
 .search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
   opacity: 1;
+}
+
+.search-form__label:has(.search-form__checkbox) {
+  cursor: pointer;
 }
 
 .search-form__label:has(.search-form__checkbox):hover .search-form__label-text {
